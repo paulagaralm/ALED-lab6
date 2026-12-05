@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="UTF-8">
+		<title>Mi primera página web: Consulta de pacientes</title>
+		<link rel="stylesheet" type="text/css" href="estilos.css">
+	</head>
+	<body>
+		<header>
+			<table>
+				<tr>
+					<td><img src="logo.png" alt="Logo"/></td>
+					<td><h1>Gestión Hospitalaria</h1></td>
+				</tr>
+			</table>
+		</header>
+		<nav>
+			<a href="index.html">Inicio</a>
+			<a href="alta.html">Alta</a>
+			<a href="baja.html">Baja</a>
+			<a href="consulta.html">Consulta</a>
+		</nav>
+		<main>
+			<h2>Consulta</h2>
+			<form method="GET" action="consulta">
+				<p> <label for="busqueda">Nombre o apellido:</label> <input type="text" name="busqueda" id="busqueda"> </p>
+				<p> <input type="submit" name="boton_consulta" value="Submit"> </p>
+			</form>
+		</main>
+		<footer><p>Contacto de emergencias: 123456789</p></footer>
+	</body>
+</html>

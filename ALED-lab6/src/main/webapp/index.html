@@ -2,29 +2,38 @@
 <html>
 	<head>
 		<meta charset="UTF-8">
-		<title>Mi primera página web</title>
+		<title>Mi primera página web: Inicio</title>
+		<link rel="stylesheet" type="text/css" href="estilos.css">
 	</head>
 	<body>
-		<table>
-			<tr>
-				<td><img src="logo.png"/></td>
-				<td><h1>Gestión Hospitalaria</h1></td>
-			</tr>
-		</table>
-		<a href='index.html'>Inicio</a>
-		<a href='alta.html'>Alta</a>
-		<a href='baja.html'>Baja</a>
-		<a href='consulta.html'>Consulta</a>
-		<h2>Inicio</h2>
-		<table>
-			<tr>
-				<td><article>
-					Esta página web ayuda registrar:
-					<p>alta, baja o consulta de los pacientes</p>
-				</article></td>
-				<td><img src="imagen2.png"/></td>
-			</tr>
-		</table>
-		<footer><h3>Contacto de emergencias: 123456789</h3></footer>
+		<header>
+			<table>
+				<tr>
+					<td><img src="logo.png" alt="Logo"/></td>
+					<td><h1>Gestión Hospitalaria</h1></td>
+				</tr>
+			</table>
+		</header>
+		<nav>
+			<a href="index.html">Inicio</a>
+			<a href="alta.html">Alta</a>
+			<a href="baja.html">Baja</a>
+			<a href="consulta.html">Consulta</a>
+		</nav>
+		<main>
+			<h2>Inicio</h2>
+			<table>
+				<tr>
+					<td><article>
+						<p>Esta página web ayuda a registrar:</p>
+						<p>alta, baja o consulta de los pacientes</p>
+					</article></td>
+					<td><aside>
+						<img src="imagen1.png" alt="Caras" onmouseout="this.src='imagen1.png'" onmouseover="this.src='imagen2.png'" onclick="this.src='imagen3.png'"/>
+					</aside></td>
+				</tr>
+			</table>
+		</main>
+		<footer><p>Contacto de emergencias: 123456789</p></footer>
 	</body>
 </html>

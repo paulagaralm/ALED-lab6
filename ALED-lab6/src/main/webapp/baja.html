@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="UTF-8">
+		<title>Mi primera página web: Baja de pacientes</title>
+		<link rel="stylesheet" type="text/css" href="estilos.css">
+	</head>
+	<body>
+		<header>
+			<table>
+				<tr>
+					<td><img src="logo.png" alt="Logo"/></td>
+					<td><h1>Gestión Hospitalaria</h1></td>
+				</tr>
+			</table>
+		</header>
+		<nav>
+			<a href="index.html">Inicio</a>
+			<a href="alta.html">Alta</a>
+			<a href="baja.html">Baja</a>
+			<a href="consulta.html">Consulta</a>
+		</nav>
+		<main>
+			<h2>Baja</h2>
+			<form method="POST" action="baja">
+				<p> <select name="dni" id="paciente">
+					<option value="12345678D">Paciente A A</option>
+					<option value="12345678R">Paciente B B</option>
+					<option value="12345678L">Paciente C C</option>
+					<option value="12345678S">Paciente D D</option>
+				</select> </p>
+				<p> <input type="submit" name="boton_baja" value="Submit"> </p>
+			</form>
+		</main>
+		<footer><p>Contacto de emergencias: 123456789</p></footer>
+	</body>
+</html>

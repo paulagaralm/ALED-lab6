@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="UTF-8">
+		<title>Mi primera página web: Alta de pacientes</title>
+		<link rel="stylesheet" type="text/css" href="estilos.css">
+		<script src="alta.js"></script>
+	</head>
+	<body>
+		<header>
+			<table>
+				<tr>
+					<td><img src="logo.png" alt="Logo"/></td>
+					<td><h1>Gestión Hospitalaria</h1></td>
+				</tr>
+			</table>
+		</header>
+		<nav>
+			<a href="index.html">Inicio</a>
+			<a href="alta.html">Alta</a>
+			<a href="baja.html">Baja</a>
+			<a href="consulta.html">Consulta</a>
+		</nav>
+		<main>
+			<h2>Alta</h2>
+			<form name="formulario" method="POST" action="alta">
+				<p> <label for="nombre">Nombre:</label> <input type="text" name="nombre" id="nombre"> </p>
+				<p> <label for="apellidos">Apellidos:</label> <input type="text" name="apellidos" id="apellidos"> </p>
+				<p> <label for="dni">DNI:</label> <input type="text" name="dni" id="dni"> </p>
+				<p> <input type="submit" name="boton_alta" value="Submit" onclick="return validar()"> </p>
+			</form>
+		</main>
+		<footer><p>Contacto de emergencias: 123456789</p></footer>
+	</body>
+</html>

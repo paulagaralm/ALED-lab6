@@ -1,0 +1,33 @@
+@charset "UTF-8";
+
+html,body{
+	margin: 0px;
+	padding: 0px;
+}
+
+body{
+	font: 16px Georgia, serif;
+}
+
+header,nav,main{
+	background: #eee;
+	border: 1px solid #999;
+	padding: 1%;
+	margin-bottom: 1px;
+	color: black;
+}
+
+nav a{
+	margin: 0px 10px 0px 0px;
+}
+
+footer{
+	background: #eee;
+	text-align: center;
+}
+
+@media screen and (max-width:599px){
+	header,footer{
+		display: none;
+	}
+}
